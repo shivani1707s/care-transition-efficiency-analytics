@@ -1,0 +1,30 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.ctvenv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Dataset files
+data/raw/*.csv
+data/processed/*.csv
+
+# Generated models
+models/*.pkl
+models/*.joblib
+
+# Logs
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db
