@@ -1,24 +1,24 @@
 Target,Model,Feature,Importance_Mean,Importance_Std
-Children in CBP custody,Random Forest,Year,-1.0658141036401502e-15,1.6280579355608326e-15
-Children in CBP custody,Random Forest,Month,0.001990277777777294,0.0022452221218718146
-Children in CBP custody,Random Forest,Quarter,-1.4210854715202005e-15,1.7404671430534636e-15
-Children in CBP custody,Random Forest,Day_of_Week,0.06639251564744963,0.18863812289994708
-Children in CBP custody,Random Forest,Previous_Report_Gap_Days,-0.007908287893921794,0.0029148160713530686
-Children in CBP custody,Random Forest,Children_apprehended_and_placed_in_CBP_custody_Lag1,-0.003729554739056873,0.004013787617948141
-Children in CBP custody,Random Forest,Children_apprehended_and_placed_in_CBP_custody_Lag2,0.01851402942485727,0.007973649152386401
-Children in CBP custody,Random Forest,Children_apprehended_and_placed_in_CBP_custody_Previous_3_Report_Mean,0.04299272850250944,0.019150397669910686
-Children in CBP custody,Random Forest,Children_in_CBP_custody_Lag1,0.1156958258356882,0.046166218736303534
-Children in CBP custody,Random Forest,Children_in_CBP_custody_Lag2,-0.34498973919387177,0.14526290928684962
-Children in CBP custody,Random Forest,Children_in_CBP_custody_Previous_3_Report_Mean,1.7632049864868722,0.7230880238258677
-Children in CBP custody,Random Forest,Children_transferred_out_of_CBP_custody_Lag1,0.005526305781795138,0.017010574135781314
-Children in CBP custody,Random Forest,Children_transferred_out_of_CBP_custody_Lag2,0.03220656330580614,0.014054141895856522
-Children in CBP custody,Random Forest,Children_transferred_out_of_CBP_custody_Previous_3_Report_Mean,0.016776372295204567,0.008640148423075318
-Children in CBP custody,Random Forest,Children_in_HHS_Care_Lag1,-0.11450610585090715,0.07425281141570227
-Children in CBP custody,Random Forest,Children_in_HHS_Care_Lag2,-0.07173500799987557,0.01866668861550328
-Children in CBP custody,Random Forest,Children_in_HHS_Care_Previous_3_Report_Mean,-0.10991957259655276,0.024428347855437255
-Children in CBP custody,Random Forest,Children_discharged_from_HHS_Care_Lag1,-0.9098689921877181,0.19375588293893517
-Children in CBP custody,Random Forest,Children_discharged_from_HHS_Care_Lag2,0.001745289899008995,0.007490202883929314
-Children in CBP custody,Random Forest,Children_discharged_from_HHS_Care_Previous_3_Report_Mean,-0.06544835936598545,0.017542017659612885
+Children in CBP custody,Random Forest,Year,2.4868995751603505e-15,1.6280579355608322e-15
+Children in CBP custody,Random Forest,Month,0.0019902777777799584,0.002245222121871746
+Children in CBP custody,Random Forest,Quarter,2.1316282072803005e-15,1.7404671430534634e-15
+Children in CBP custody,Random Forest,Day_of_Week,0.06639251564745283,0.1886381228999471
+Children in CBP custody,Random Forest,Previous_Report_Gap_Days,-0.007908287893918597,0.00291481607135313
+Children in CBP custody,Random Forest,Children_apprehended_and_placed_in_CBP_custody_Lag1,-0.0037295547390536754,0.004013787617947751
+Children in CBP custody,Random Forest,Children_apprehended_and_placed_in_CBP_custody_Lag2,0.018514029424860468,0.007973649152386764
+Children in CBP custody,Random Forest,Children_apprehended_and_placed_in_CBP_custody_Previous_3_Report_Mean,0.042992728502512456,0.019150397669910644
+Children in CBP custody,Random Forest,Children_in_CBP_custody_Lag1,0.11569582583569193,0.04616621873630363
+Children in CBP custody,Random Forest,Children_in_CBP_custody_Lag2,-0.3449897391938682,0.14526290928684962
+Children in CBP custody,Random Forest,Children_in_CBP_custody_Previous_3_Report_Mean,1.7632049864868762,0.7230880238258679
+Children in CBP custody,Random Forest,Children_transferred_out_of_CBP_custody_Lag1,0.0055263057817986905,0.01701057413578057
+Children in CBP custody,Random Forest,Children_transferred_out_of_CBP_custody_Lag2,0.032206563305810045,0.014054141895857025
+Children in CBP custody,Random Forest,Children_transferred_out_of_CBP_custody_Previous_3_Report_Mean,0.01677637229520812,0.008640148423075446
+Children in CBP custody,Random Forest,Children_in_HHS_Care_Lag1,-0.11450610585090396,0.07425281141570242
+Children in CBP custody,Random Forest,Children_in_HHS_Care_Lag2,-0.07173500799987238,0.018666688615503257
+Children in CBP custody,Random Forest,Children_in_HHS_Care_Previous_3_Report_Mean,-0.1099195725965492,0.024428347855437255
+Children in CBP custody,Random Forest,Children_discharged_from_HHS_Care_Lag1,-0.9098689921877146,0.19375588293893517
+Children in CBP custody,Random Forest,Children_discharged_from_HHS_Care_Lag2,0.0017452898990121923,0.007490202883929758
+Children in CBP custody,Random Forest,Children_discharged_from_HHS_Care_Previous_3_Report_Mean,-0.0654483593659819,0.017542017659612885
 Children in CBP custody,HistGradientBoosting,Year,0.0,0.0
 Children in CBP custody,HistGradientBoosting,Month,-0.013397768216544748,0.011907392380223389
 Children in CBP custody,HistGradientBoosting,Quarter,0.0,0.0
@@ -79,26 +79,26 @@ Children in HHS Care,HistGradientBoosting,Children_in_HHS_Care_Previous_3_Report
 Children in HHS Care,HistGradientBoosting,Children_discharged_from_HHS_Care_Lag1,0.0617863115396176,0.022770634294468173
 Children in HHS Care,HistGradientBoosting,Children_discharged_from_HHS_Care_Lag2,9.094947017729283e-14,1.8189894035458568e-13
 Children in HHS Care,HistGradientBoosting,Children_discharged_from_HHS_Care_Previous_3_Report_Mean,0.0,0.0
-Children discharged from HHS Care,Random Forest,Year,-3.552713678800501e-16,7.105427357601003e-16
-Children discharged from HHS Care,Random Forest,Month,0.0037569444444422117,0.0018107777044853374
-Children discharged from HHS Care,Random Forest,Quarter,-8.881784197001252e-16,8.881784197001252e-16
-Children discharged from HHS Care,Random Forest,Day_of_Week,-0.18770002857456164,0.11898090587934511
+Children discharged from HHS Care,Random Forest,Year,-1.7763568394002506e-16,5.329070518200752e-16
+Children discharged from HHS Care,Random Forest,Month,0.0037569444444429225,0.0018107777044859019
+Children discharged from HHS Care,Random Forest,Quarter,-7.105427357601002e-16,8.702335715267317e-16
+Children discharged from HHS Care,Random Forest,Day_of_Week,-0.18770002857456144,0.1189809058793451
 Children discharged from HHS Care,Random Forest,Previous_Report_Gap_Days,-0.0010906098434759314,0.002742817306761205
-Children discharged from HHS Care,Random Forest,Children_apprehended_and_placed_in_CBP_custody_Lag1,0.006411735742923419,0.006890524516630765
-Children discharged from HHS Care,Random Forest,Children_apprehended_and_placed_in_CBP_custody_Lag2,0.050904454080957964,0.02052476679956565
-Children discharged from HHS Care,Random Forest,Children_apprehended_and_placed_in_CBP_custody_Previous_3_Report_Mean,0.026106640115577128,0.018593749708596778
-Children discharged from HHS Care,Random Forest,Children_in_CBP_custody_Lag1,-0.10289058864475571,0.03193401619124819
-Children discharged from HHS Care,Random Forest,Children_in_CBP_custody_Lag2,-0.5490770785792025,0.15589538876456505
-Children discharged from HHS Care,Random Forest,Children_in_CBP_custody_Previous_3_Report_Mean,-0.9960501049626714,0.4137010003482157
-Children discharged from HHS Care,Random Forest,Children_transferred_out_of_CBP_custody_Lag1,-0.03378142158004618,0.02633957309789894
-Children discharged from HHS Care,Random Forest,Children_transferred_out_of_CBP_custody_Lag2,0.01584711012109121,0.018022191178736595
-Children discharged from HHS Care,Random Forest,Children_transferred_out_of_CBP_custody_Previous_3_Report_Mean,-0.01384909549027622,0.010125068613576736
-Children discharged from HHS Care,Random Forest,Children_in_HHS_Care_Lag1,-0.18883428708545563,0.09028768817324699
-Children discharged from HHS Care,Random Forest,Children_in_HHS_Care_Lag2,-0.07402669403708781,0.03143475521828582
-Children discharged from HHS Care,Random Forest,Children_in_HHS_Care_Previous_3_Report_Mean,-0.09954509889324718,0.041141898434953784
-Children discharged from HHS Care,Random Forest,Children_discharged_from_HHS_Care_Lag1,0.4620991156720091,0.18660676726326453
-Children discharged from HHS Care,Random Forest,Children_discharged_from_HHS_Care_Lag2,0.004308494367944426,0.007519991309990323
-Children discharged from HHS Care,Random Forest,Children_discharged_from_HHS_Care_Previous_3_Report_Mean,0.0029325556404057097,0.01604716152754789
+Children discharged from HHS Care,Random Forest,Children_apprehended_and_placed_in_CBP_custody_Lag1,0.006411735742923419,0.006890524516630484
+Children discharged from HHS Care,Random Forest,Children_apprehended_and_placed_in_CBP_custody_Lag2,0.05090445408095849,0.020524766799565382
+Children discharged from HHS Care,Random Forest,Children_apprehended_and_placed_in_CBP_custody_Previous_3_Report_Mean,0.026106640115578016,0.01859374970859711
+Children discharged from HHS Care,Random Forest,Children_in_CBP_custody_Lag1,-0.10289058864475553,0.03193401619124826
+Children discharged from HHS Care,Random Forest,Children_in_CBP_custody_Lag2,-0.549077078579203,0.1558953887645647
+Children discharged from HHS Care,Random Forest,Children_in_CBP_custody_Previous_3_Report_Mean,-0.9960501049626707,0.413701000348215
+Children discharged from HHS Care,Random Forest,Children_transferred_out_of_CBP_custody_Lag1,-0.03378142158004547,0.02633957309789876
+Children discharged from HHS Care,Random Forest,Children_transferred_out_of_CBP_custody_Lag2,0.01584711012109121,0.018022191178737042
+Children discharged from HHS Care,Random Forest,Children_transferred_out_of_CBP_custody_Previous_3_Report_Mean,-0.013849095490276575,0.010125068613576793
+Children discharged from HHS Care,Random Forest,Children_in_HHS_Care_Lag1,-0.1888342870854558,0.09028768817324685
+Children discharged from HHS Care,Random Forest,Children_in_HHS_Care_Lag2,-0.07402669403708781,0.03143475521828584
+Children discharged from HHS Care,Random Forest,Children_in_HHS_Care_Previous_3_Report_Mean,-0.09954509889324754,0.041141898434953646
+Children discharged from HHS Care,Random Forest,Children_discharged_from_HHS_Care_Lag1,0.46209911567200945,0.18660676726326475
+Children discharged from HHS Care,Random Forest,Children_discharged_from_HHS_Care_Lag2,0.004308494367944604,0.007519991309990369
+Children discharged from HHS Care,Random Forest,Children_discharged_from_HHS_Care_Previous_3_Report_Mean,0.002932555640405887,0.016047161527547784
 Children discharged from HHS Care,HistGradientBoosting,Year,0.0,0.0
 Children discharged from HHS Care,HistGradientBoosting,Month,0.14613187521720228,0.034132438707860924
 Children discharged from HHS Care,HistGradientBoosting,Quarter,0.0,0.0

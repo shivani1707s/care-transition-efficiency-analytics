@@ -1,0 +1,25 @@
+CARE TRANSITION EFFICIENCY & PLACEMENT OUTCOME ANALYTICS
+MODEL EVALUATION REPORT
+=================================================================
+
+Target: Children discharged from HHS Care
+Best approach: Persistence Baseline
+MAE: 5.576
+RMSE: 7.590
+R2: -0.442
+
+Target: Children in CBP custody
+Best approach: Persistence Baseline
+MAE: 8.118
+RMSE: 10.763
+R2: 0.174
+
+Target: Children in HHS Care
+Best approach: Persistence Baseline
+MAE: 10.389
+RMSE: 14.172
+R2: 0.994
+
+KEY FINDING
+The persistence baseline outperformed the tested machine learning models on all three targets.
+Predictions refer to the next reported observation, not an exact daily forecast.
