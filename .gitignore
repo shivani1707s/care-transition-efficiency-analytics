@@ -15,7 +15,7 @@ env/
 .vscode/
 
 # Dataset files
-data/raw/*.csv
+data/raw/*
 data/processed/*.csv
 
 # Generated models
@@ -28,3 +28,7 @@ models/*.joblib
 # Operating system
 .DS_Store
 Thumbs.db
+
+# Secrets
+.env
+.streamlit/secrets.toml
