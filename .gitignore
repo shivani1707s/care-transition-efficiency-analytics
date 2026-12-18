@@ -16,7 +16,6 @@ env/
 
 # Dataset files
 data/raw/*
-data/processed/*.csv
 
 # Generated models
 models/*.pkl
